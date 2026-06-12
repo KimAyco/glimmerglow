@@ -14,7 +14,12 @@
   <header class="header" id="header">
     <div class="header__inner container">
       <nav class="nav">
-        <a href="#home" class="nav__logo">Luxe<span>.</span></a>
+        <a href="#home" class="nav__logo">
+          <span class="nav__logo-mark">
+            <img src="assets/images/logo.png" alt="" width="32" height="32" />
+          </span>
+          Luxe<span class="nav__logo-dot">.</span>
+        </a>
 
         <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
           <span class="nav__toggle-bar"></span>
@@ -36,9 +41,8 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero__bg" aria-hidden="true">
-        <div class="hero__orb hero__orb--1"></div>
-        <div class="hero__orb hero__orb--2"></div>
-        <div class="hero__grid-pattern"></div>
+        <img class="hero__bg-image" src="assets/images/hero-bg.webp" alt="" fetchpriority="high" />
+        <div class="hero__bg-overlay"></div>
       </div>
 
       <div class="container hero__layout">
@@ -73,13 +77,6 @@
             <div class="bento__card bento__card--main">
               <img src="assets/images/lash-volume.jpg" alt="2D volume eyelash extensions" loading="eager" />
               <span class="bento__label">Volume Lashes</span>
-              <div class="hero__float-card">
-                <span class="hero__float-card-icon">✦</span>
-                <div>
-                  <p class="hero__float-card-title">Next available</p>
-                  <p class="hero__float-card-text">Tomorrow · 2:30 PM</p>
-                </div>
-              </div>
             </div>
             <div class="bento__card bento__card--sm">
               <img src="assets/images/nail-flower.jpg" alt="Pink floral nail art" loading="eager" />
@@ -158,104 +155,123 @@
     <!-- Services -->
     <section class="section section--alt" id="services">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="badge">What We Offer</span>
-          <h2 class="section-title">Crafted with care,<br />designed for you.</h2>
-          <p class="section-intro">Every treatment is personalized by certified technicians using premium, long-lasting products.</p>
+        <div class="section-intro-row reveal">
+          <div class="section-header">
+            <span class="badge">What We Offer</span>
+            <h2 class="section-title">Crafted with care,<br />designed for you.</h2>
+            <p class="section-intro">Every treatment is personalized by certified technicians using premium, long-lasting products.</p>
+          </div>
+          <figure class="section-intro-media" aria-hidden="true">
+            <img class="section-intro-media__monstera" src="assets/images/monstera.png" alt="" loading="lazy" />
+            <img class="section-intro-media__flower" src="assets/images/flower.png" alt="" loading="lazy" />
+            <img class="section-intro-media__flower-alt" src="assets/images/flowe2.png" alt="" loading="lazy" />
+            <img class="section-intro-media__blossom" src="assets/images/flower3.png" alt="" loading="lazy" />
+          </figure>
         </div>
 
         <div class="services-grid">
           <article class="service-card reveal" data-delay="0">
             <div class="service-card__preview">
               <img src="assets/images/nail-french.jpg" alt="Elegant french tip acrylic nails" loading="lazy" />
-            </div>
-            <div class="service-card__top">
-              <div class="service-card__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-2 3-3.5 6-3.5 9a3.5 3.5 0 0 0 7 0c0-3-1.5-6-3.5-9z"/><path d="M12 15v6M9 21h6"/></svg>
+              <div class="service-card__preview-cap">
+                <span class="service-card__num">01</span>
+                <h3 class="service-card__title">Nail Services</h3>
               </div>
-              <span class="service-card__num">01</span>
             </div>
-            <h3 class="service-card__title">Nail Services</h3>
-            <p class="service-card__desc">Sculpted, polished, and perfected with premium gel and acrylic products.</p>
-            <ul class="service-card__tags">
-              <li>Manicures</li>
-              <li>Gel Polish</li>
-              <li>Nail Art</li>
-              <li>Extensions</li>
-            </ul>
-            <a href="#pricing" class="service-card__link">View pricing <span aria-hidden="true">→</span></a>
+            <div class="service-card__body">
+              <div class="service-card__meta">
+                <div class="service-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-2 3-3.5 6-3.5 9a3.5 3.5 0 0 0 7 0c0-3-1.5-6-3.5-9z"/><path d="M12 15v6M9 21h6"/></svg>
+                </div>
+                <p class="service-card__desc">Sculpted, polished, and perfected with premium products.</p>
+              </div>
+              <div class="service-card__footer">
+                <ul class="service-card__tags">
+                  <li>Manicures</li>
+                  <li>Gel Polish</li>
+                  <li>Nail Art</li>
+                  <li>Extensions</li>
+                </ul>
+                <a href="#pricing" class="service-card__link">View pricing <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
           </article>
 
           <article class="service-card service-card--accent reveal" data-delay="120">
             <div class="service-card__preview">
               <img src="assets/images/lash-natural.jpg" alt="Natural lash extension style" loading="lazy" />
-            </div>
-            <div class="service-card__top">
-              <div class="service-card__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 14c3-5 7-7 9-7s6 2 9 7"/><path d="M7 15l-2 3M12 16v5M17 15l2 3"/></svg>
+              <div class="service-card__preview-cap">
+                <span class="service-card__num">02</span>
+                <h3 class="service-card__title">Eyelash Services</h3>
               </div>
-              <span class="service-card__num">02</span>
             </div>
-            <h3 class="service-card__title">Eyelash Services</h3>
-            <p class="service-card__desc">Wake up camera-ready with custom lash extensions and lifts tailored to your eye shape.</p>
-            <ul class="service-card__tags">
-              <li>Classic</li>
-              <li>Volume</li>
-              <li>Hybrid</li>
-              <li>Lash Lift</li>
-            </ul>
-            <a href="#pricing" class="service-card__link">View pricing <span aria-hidden="true">→</span></a>
+            <div class="service-card__body">
+              <div class="service-card__meta">
+                <div class="service-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 14c3-5 7-7 9-7s6 2 9 7"/><path d="M7 15l-2 3M12 16v5M17 15l2 3"/></svg>
+                </div>
+                <p class="service-card__desc">Custom lash extensions and lifts tailored to your eye shape.</p>
+              </div>
+              <div class="service-card__footer">
+                <ul class="service-card__tags">
+                  <li>Classic</li>
+                  <li>Volume</li>
+                  <li>Hybrid</li>
+                  <li>Lash Lift</li>
+                </ul>
+                <a href="#pricing" class="service-card__link">View pricing <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <div class="flow-divider flow-divider--on-alt" aria-hidden="true">
-      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path d="M0,44 C180,56 360,48 720,28 C1080,8 1260,24 1440,40 L1440,72 L0,72 Z" fill="var(--bg-dark)"/></svg>
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path d="M0,44 C180,56 360,48 720,28 C1080,8 1260,24 1440,40 L1440,72 L0,72 Z" fill="var(--bg)"/></svg>
     </div>
 
     <!-- Gallery -->
-    <section class="section section--dark" id="gallery">
+    <section class="section" id="gallery">
       <div class="container">
-        <div class="section-header section-header--light reveal">
-          <span class="badge badge--light">Portfolio</span>
+        <div class="section-header">
+          <span class="badge">Portfolio</span>
           <h2 class="section-title">Our latest work.</h2>
         </div>
 
         <div class="gallery-bento">
-          <figure class="gallery-item gallery-item--tall reveal" data-delay="0">
+          <figure class="gallery-item gallery-item--tall">
             <img src="assets/images/lash-volume.jpg" alt="2D volume eyelash extensions for everyday wear" loading="lazy" />
             <figcaption>Volume Lashes</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="60">
+          <figure class="gallery-item">
             <img src="assets/images/nail-flower.jpg" alt="Pink and white floral nail design" loading="lazy" />
             <figcaption>Floral Nails</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="120">
+          <figure class="gallery-item">
             <img src="assets/images/lash-natural.jpg" alt="Natural lash extension look" loading="lazy" />
             <figcaption>Natural Lashes</figcaption>
           </figure>
-          <figure class="gallery-item gallery-item--wide reveal" data-delay="180">
-            <img src="assets/images/nail-french.jpg" alt="Elegant french tip acrylic nails" loading="lazy" />
-            <figcaption>French Tip Acrylics</figcaption>
-          </figure>
-          <figure class="gallery-item reveal" data-delay="240">
+          <figure class="gallery-item">
             <img src="assets/images/lash-classic.jpg" alt="Classic natural eyelash extensions" loading="lazy" />
             <figcaption>Classic Lashes</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="300">
+          <figure class="gallery-item gallery-item--wide">
+            <img src="assets/images/gallery-french-wide.webp" alt="Elegant french tip acrylic nails" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
             <img src="assets/images/nail-cherry-blossom.jpg" alt="Cherry blossom inspired nails" loading="lazy" />
             <figcaption>Cherry Blossom</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="360">
+          <figure class="gallery-item">
             <img src="assets/images/lash-duo.jpg" alt="Lash extension duo look" loading="lazy" />
             <figcaption>Lash Duo</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="420">
+          <figure class="gallery-item">
             <img src="assets/images/nail-art.jpg" alt="Creative nail art design" loading="lazy" />
             <figcaption>Nail Art</figcaption>
           </figure>
-          <figure class="gallery-item reveal" data-delay="480">
+          <figure class="gallery-item gallery-item--wide">
             <img src="assets/images/nail-ombre.jpg" alt="Ombre nail color design" loading="lazy" />
             <figcaption>Ombre Nails</figcaption>
           </figure>
@@ -263,7 +279,7 @@
       </div>
     </section>
 
-    <div class="flow-divider flow-divider--on-dark" aria-hidden="true">
+    <div class="flow-divider flow-divider--on-alt" aria-hidden="true">
       <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path d="M0,28 C360,60 720,12 1080,44 C1260,56 1380,48 1440,40 L1440,72 L0,72 Z" fill="var(--bg)"/></svg>
     </div>
 
